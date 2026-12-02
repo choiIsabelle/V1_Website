@@ -1,5 +1,5 @@
 import styled, { keyframes } from "styled-components";
-import isabelle_img from "../images/isabelle_2026_1_web.png";
+import isabelle_img from "../images/headshot26_web.png";
 
 const BoxOutline = styled.div`
   border: 5px solid #da2780;
